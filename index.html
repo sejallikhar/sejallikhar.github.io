@@ -115,6 +115,7 @@ button.btn{font:inherit;font-weight:500;font-size:15px;background:none;color:var
 @media (max-width:820px){.hero-grid,.cgrid{grid-template-columns:1fr}.portrait{order:-1;width:190px;margin:8px 0 14px 12px;justify-self:start}.cgrid{gap:36px}}
 @media (max-width:640px){nav a:not(.keep){display:none}.hero .trail,.plane{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}.r{opacity:1;transform:none}.line>span{transform:none}.role,.cta{opacity:1}.hero .wave{stroke-dashoffset:0}.plane{display:none}.portrait{opacity:1}}
+.proj ul{grid-template-columns:1fr;max-width:60em}
 </style>
 </head>
 <body>
@@ -184,14 +185,17 @@ button.btn{font:inherit;font-weight:500;font-size:15px;background:none;color:var
 <li>Integrated Gmail OAuth, Twilio and social platforms, reducing manual work by 50%.</li>
 </ul><div class="chips" style="margin-top:20px"><span>FastAPI</span><span>LangGraph</span><span>React</span><span>TypeScript</span><span>MySQL</span><span>Twilio</span><span>AWS</span></div></div></div>
 </div>
-<div class="proj r">
-<button class="h" aria-expanded="false"><div><h3>AI Content Automation Engine for JJ Virgin</h3><p class="meta" style="margin:4px 0 0">May 2025 to September 2025</p><p class="tag">An end-to-end generative AI engine that turns raw content into published posts.</p></div><span class="pm"></span></button>
-<div class="body"><div><ul>
-<li>Ingests, transcribes, transforms and publishes 30+ assets a day.</li>
-<li>Built NLP, LLM and Whisper speech-to-text pipelines, cutting content prep time by 60%.</li>
-<li>Used RunwayML for scripts, voice synthesis, video enhancement and captions, improving turnaround by 50%.</li>
-<li>Automated publishing to YouTube, TikTok and Instagram.</li>
-</ul><div class="chips" style="margin-top:20px"><span>Python</span><span>OpenAI</span><span>Whisper</span><span>Zapier</span><span>RunwayML</span><span>Google Drive API</span></div></div></div>
+<div class="proj r open">
+<button class="h" aria-expanded="true"><div><h3>AI Content Automation Engine for JJ Virgin</h3><p class="meta" style="margin:4px 0 0">May 2025 to September 2025</p><p class="tag">An end-to-end generative AI engine that turns raw content into published posts.</p></div><span class="pm"></span></button>
+<div class="body"><div><p style="padding-top:22px;max-width:60em"><b>Overview:</b> Preparing and publishing content for several platforms takes many separate steps. I designed one automated pipeline for JJ Virgin that takes content from intake to publishing and processes 30+ assets a day.</p>
+<ul>
+<li><b>Ingest:</b> content is brought into the pipeline using Google Drive APIs and Zapier.</li>
+<li><b>Transcribe:</b> Whisper converts speech to text.</li>
+<li><b>Transform:</b> NLP and LLM pipelines built on OpenAI APIs turn the material into new content.</li>
+<li><b>Produce:</b> RunwayML handles script generation, voice synthesis, video enhancement and captions.</li>
+<li><b>Publish:</b> finished content is automatically published to YouTube, TikTok and Instagram.</li>
+<li><b>Results:</b> content preparation time fell by 60% and turnaround time improved by 50%.</li>
+</ul><div class="chips" style="margin-top:20px"><span>Python</span><span>FastAPI</span><span>OpenAI</span><span>Whisper</span><span>Zapier</span><span>RunwayML</span><span>Google Drive API</span></div></div></div>
 </div>
 </div></section>
 
